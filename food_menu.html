@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お料理メニュー | 遊や</title>
+    <meta name="description" content="遊やのお料理メニュー。お得な女子会コースから、市場直送の海鮮、こだわりの一品料理、串焼きまで幅広く取り揃えております。">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        .menu-page {
+            padding: 140px 0 100px;
+            background-color: var(--bg-light);
+        }
+        .menu-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+        }
+        .menu-category {
+            margin-bottom: 60px;
+        }
+        .menu-category h2 {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .menu-subcategory {
+            margin-bottom: 30px;
+        }
+        .menu-subcategory h3 {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+            background: #f9f4ef;
+            padding: 8px 15px;
+            border-left: 4px solid var(--primary);
+        }
+        .menu-list {
+            list-style: none;
+            padding: 0;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 10px 0;
+            border-bottom: 1px dotted #ccc;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .item-name {
+            font-weight: 700;
+        }
+        .item-price {
+            font-family: var(--font-serif);
+            color: var(--primary-dark);
+            font-weight: 700;
+        }
+        .item-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 5px;
+            display: block;
+        }
+        .menu-note-box {
+            background: #fff8f0;
+            border: 1px solid #ffe0b2;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        .menu-note-box ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        .back-btn {
+            text-align: center;
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            .menu-container {
+                padding: 30px 20px;
+            }
+            .menu-page {
+                padding: 100px 0 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header (Same as index) -->
+    <header id="header" class="scrolled">
+        <div class="container header-inner">
+            <h1 class="logo">
+                <a href="index.html">遊や</a>
+            </h1>
+            <nav class="nav-desktop">
+                <ul>
+                    <li><a href="index.html#about">こだわり</a></li>
+                    <li><a href="index.html#menu">メニュー</a></li>
+                    <li><a href="index.html#access">アクセス</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="https://www.hotpepper.jp/strJ001216448/" target="_blank" class="btn btn-primary btn-sm">WEB予約</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="menu-page">
+        <div class="container">
+            <div class="menu-container">
+                <div class="section-title">
+                    <span class="en">Food Menu</span>
+                    <h1>お料理メニュー</h1>
+                </div>
+
+                <!-- Course Section -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-lightbulb"></i> お得なコース・プラン</h2>
+                    <p style="margin-bottom: 20px;">少人数から大人数まで、シーンに合わせて選べるプランです。</p>
+                    
+                    <div class="menu-subcategory">
+                        <h3>【女子会限定】女子会コース</h3>
+                        <div class="menu-note-box">
+                            <p><strong>価格：3,980円</strong></p>
+                            <ul>
+                                <li>内容：料理8品（デザート付）</li>
+                                <li>特典：飲み放題 無制限</li>
+                                <li>備考：要予約（4名様〜） / ドリンクラストオーダー 0:00 / 女性の方限定</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>ご宴会コース（4名様〜）</h3>
+                        <p style="font-size: 0.9rem; margin-bottom: 10px;">ご予算に合わせて選べる料理のみのコースです。</p>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">1,000円コース</span><span class="item-price">料理4品</span></li>
+                            <li class="menu-item"><span class="item-name">2,000円コース</span><span class="item-price">料理6品</span></li>
+                            <li class="menu-item"><span class="item-name">3,000円コース</span><span class="item-price">料理8品</span></li>
+                            <li class="menu-item"><span class="item-name">4,000円コース</span><span class="item-price">料理10品</span></li>
+                            <li class="menu-item"><span class="item-name">5,000円コース</span><span class="item-price">料理12品</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>飲み放題プラン</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <div>
+                                    <span class="item-name">宴会コースご利用の方</span>
+                                    <span class="item-desc">2時間（延長1時間 1,000円）</span>
+                                </div>
+                                <span class="item-price">2,500円</span>
+                            </li>
+                            <li class="menu-item"><span class="item-name">単品飲み放題</span><span class="item-price">3,500円</span></li>
+                        </ul>
+                        <p style="font-size: 0.85rem; color: var(--primary-dark); margin-top: 10px; font-weight: 700;">※平日限定特典：平日（金・土・日・祝・祝前日除く）は500円引き！</p>
+                    </div>
+                </section>
+
+                <!-- Appetizers -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-utensils"></i> おつまみ・一品料理</h2>
+                    
+                    <div class="menu-subcategory">
+                        <h3>とりあえずの一品</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">若鶏ネギポン酢 <span style="color:red; font-size: 0.7em;">人気No.1!</span></span><span class="item-price">650円</span></li>
+                            <li class="menu-item"><span class="item-name">だしまきたまご <span style="color:var(--primary); font-size: 0.7em;">自家製白だし</span></span><span class="item-price">850円</span></li>
+                            <li class="menu-item"><span class="item-name">鮮魚 爆弾</span><span class="item-price">980円</span></li>
+                            <li class="menu-item"><span class="item-name">おいんこ盛</span><span class="item-price">600円</span></li>
+                            <li class="menu-item"><span class="item-name">あげだし豆腐</span><span class="item-price">650円</span></li>
+                            <li class="menu-item"><span class="item-name">チーズ盛り</span><span class="item-price">700円</span></li>
+                            <li class="menu-item"><span class="item-name">冷奴</span><span class="item-price">400円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>遊やオススメ！！</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <div>
+                                    <span class="item-name">カキ醤油まぜそば</span>
+                                    <span class="item-desc">ぷるぷる背脂たっぷり！</span>
+                                </div>
+                                <span class="item-price">950円</span>
+                            </li>
+                            <li class="menu-item">
+                                <div>
+                                    <span class="item-name">たまごチャーハン</span>
+                                    <span class="item-desc">店主自信あり！</span>
+                                </div>
+                                <span class="item-price">950円</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>お酒の肴</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">クジラの赤身肉の干物</span><span class="item-price">850円</span></li>
+                            <li class="menu-item"><span class="item-name">黒糖そら豆</span><span class="item-price">500円</span></li>
+                            <li class="menu-item"><span class="item-name">エイヒレ</span><span class="item-price">500円</span></li>
+                            <li class="menu-item"><span class="item-name">梅水晶</span><span class="item-price">500円</span></li>
+                            <li class="menu-item"><span class="item-name">茶豆</span><span class="item-price">380円</span></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Salad -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-leaf"></i> 生野菜サラダ</h2>
+                    <div class="menu-note-box">
+                        <p><strong>ベース価格：500円</strong></p>
+                        <p style="font-size: 0.9rem;">お好みのドレッシングとトッピングを自由に選べるカスタム形式です。</p>
+                        <div style="margin-top: 15px;">
+                            <p><strong>ドレッシング：</strong><br>イタリアン、赤フレンチ、ごま、和風、シーザー</p>
+                        </div>
+                        <div style="margin-top: 15px;">
+                            <p><strong>トッピング：</strong></p>
+                            <ul class="menu-list">
+                                <li class="menu-item"><span class="item-name">からあげ</span><span class="item-price">300円</span></li>
+                                <li class="menu-item"><span class="item-name">ベーコン</span><span class="item-price">200円</span></li>
+                                <li class="menu-item"><span class="item-name">ゆでたまご、トマト、豆腐</span><span class="item-price">各150円</span></li>
+                                <li class="menu-item"><span class="item-name">わかめ</span><span class="item-price">100円</span></li>
+                                <li class="menu-item"><span class="item-name">かつおぶし、のり</span><span class="item-price">各50円</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Fried / Grilled -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-fire"></i> 串焼き・串あげ・あげもの</h2>
+                    
+                    <div class="menu-subcategory">
+                        <h3>串焼き（タレ or 塩）</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">おまかせ5本盛り合わせ</span><span class="item-price">980円</span></li>
+                            <li class="menu-item"><span class="item-name">単品（ネギマ、もも、カルビ、ヤゲン軟骨、つくね、レバー、豚ハラミ）</span><span class="item-price">各200円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>串あげ</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">おまかせ5本盛り合わせ</span><span class="item-price">700円</span></li>
+                            <li class="menu-item"><span class="item-name">単品（ハム、エビ、アジ、うずら、玉ネギ、しいたけ、ウィンナー、豚ネギ）</span><span class="item-price">各150円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>あげもの</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">若鶏のからあげ</span><span class="item-price">700円</span></li>
+                            <li class="menu-item"><span class="item-name">軟骨のからあげ</span><span class="item-price">600円</span></li>
+                            <li class="menu-item"><span class="item-name">イカのからあげ</span><span class="item-price">800円</span></li>
+                            <li class="menu-item"><span class="item-name">ポテトフライ</span><span class="item-price">500円</span></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Oden -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-bowl-food"></i> おでん（10月〜3月 期間限定）</h2>
+                    <p style="font-size: 0.85rem; margin-bottom: 15px;">※オーダーは4点から承ります。</p>
+                    <ul class="menu-list">
+                        <li class="menu-item"><span class="item-name">ソーセージ、ちくわぶ</span><span class="item-price">各160円</span></li>
+                        <li class="menu-item"><span class="item-name">たまご、しらたき</span><span class="item-price">各150円</span></li>
+                        <li class="menu-item"><span class="item-name">大根、こんにゃく、はんぺん、ちくわ</span><span class="item-price">各120円</span></li>
+                    </ul>
+                </section>
+
+                <!-- Meals / Dessert -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-bowl-rice"></i> お食事・デザート</h2>
+                    
+                    <div class="menu-subcategory">
+                        <h3>お食事</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">納豆チャーハン</span><span class="item-price">700円</span></li>
+                            <li class="menu-item"><span class="item-name">ざるそば / 温そば（うどん変更可）</span><span class="item-price">600円</span></li>
+                            <li class="menu-item"><span class="item-name">ソース焼きそば</span><span class="item-price">680円</span></li>
+                            <li class="menu-item"><span class="item-name">焼きうどん</span><span class="item-price">680円</span></li>
+                            <li class="menu-item"><span class="item-name">お茶漬け（梅・シャケ）</span><span class="item-price">550円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>甘味（デザート）</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">黒みつきなこ</span><span class="item-price">450円</span></li>
+                            <li class="menu-item"><span class="item-name">日替わりあいす</span><span class="item-price">400円</span></li>
+                            <li class="menu-item"><span class="item-name">バニラあいす</span><span class="item-price">350円</span></li>
+                            <li class="menu-item"><span class="item-name">手作りシャーベット</span><span class="item-price">300円</span></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <div class="back-btn">
+                    <a href="index.html" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> トップページに戻る</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="copyright">&copy; 遊や All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

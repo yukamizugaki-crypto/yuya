@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お飲み物メニュー | 遊や</title>
+    <meta name="description" content="遊やのお飲み物メニュー。キリン一番搾り、厳選日本酒、多彩なハイボールやサワー、果実酒まで幅広く取り揃えております。">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        .menu-page {
+            padding: 140px 0 100px;
+            background-color: var(--bg-light);
+        }
+        .menu-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+        }
+        .menu-category {
+            margin-bottom: 60px;
+        }
+        .menu-category h2 {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--primary-dark);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .menu-subcategory {
+            margin-bottom: 30px;
+        }
+        .menu-subcategory h3 {
+            font-family: var(--font-serif);
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+            background: #f9f4ef;
+            padding: 8px 15px;
+            border-left: 4px solid var(--primary);
+        }
+        .menu-list {
+            list-style: none;
+            padding: 0;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 10px 0;
+            border-bottom: 1px dotted #ccc;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .item-name {
+            font-weight: 700;
+        }
+        .item-price {
+            font-family: var(--font-serif);
+            color: var(--primary-dark);
+            font-weight: 700;
+        }
+        .item-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 5px;
+            display: block;
+        }
+        .back-btn {
+            text-align: center;
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            .menu-container {
+                padding: 30px 20px;
+            }
+            .menu-page {
+                padding: 100px 0 60px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="scrolled">
+        <div class="container header-inner">
+            <h1 class="logo">
+                <a href="index.html">遊や</a>
+            </h1>
+            <nav class="nav-desktop">
+                <ul>
+                    <li><a href="index.html#about">こだわり</a></li>
+                    <li><a href="index.html#menu">メニュー</a></li>
+                    <li><a href="index.html#access">アクセス</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="https://www.hotpepper.jp/strJ001216448/" target="_blank" class="btn btn-primary btn-sm">WEB予約</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="menu-page">
+        <div class="container">
+            <div class="menu-container">
+                <div class="section-title">
+                    <span class="en">Drink Menu</span>
+                    <h1>お飲み物メニュー</h1>
+                </div>
+
+                <!-- Beer & Non-alc -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-beer-mug-empty"></i> ビール・ホッピー・ノンアルコール</h2>
+                    
+                    <div class="menu-subcategory">
+                        <h3>ビール</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <div>
+                                    <span class="item-name">キリン一番搾り〈生〉</span>
+                                    <span class="item-desc">中ジョッキ</span>
+                                </div>
+                                <span class="item-price">680円</span>
+                            </li>
+                            <li class="menu-item"><span class="item-name">グラス(小)</span><span class="item-price">500円</span></li>
+                            <li class="menu-item"><span class="item-name">メガジョッキ</span><span class="item-price">1,100円</span></li>
+                        </ul>
+                        
+                        <p style="margin-top: 20px; font-weight: 700; font-size: 0.9rem;">瓶ビール（各800円）</p>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">サッポロラガー赤ラベル / アサヒスーパードライ</span></li>
+                            <li class="menu-item"><span class="item-name">キリン一番搾り / ハートランド</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>ホッピー</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">ホッピーセット（白・黒）</span><span class="item-price">550円</span></li>
+                            <li class="menu-item"><span class="item-name">追加なか</span><span class="item-price">200円</span></li>
+                            <li class="menu-item"><span class="item-name">追加ホッピー</span><span class="item-price">350円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>ノンアルコール</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">キリン グリーンズフリー（小瓶）</span><span class="item-price">500円</span></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Sake -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-bottle-water"></i> 日本酒</h2>
+                    <p style="margin-bottom: 20px;">全国から厳選した銘酒を取り揃えております。</p>
+                    
+                    <div class="menu-subcategory">
+                        <h3>1合（各600円）</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">梅一輪 蔵出し辛口（千葉）</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>4合瓶（720ml）</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">〆張鶴 / 越乃寒梅</span><span class="item-price">各3,000円</span></li>
+                            <li class="menu-item"><span class="item-name">紀土 / 黒龍 いっちょらい / 九頭龍 / 風の森</span><span class="item-price">各3,500円</span></li>
+                            <li class="menu-item"><span class="item-name">田中六五</span><span class="item-price">4,500円</span></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Highball & Sour -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-glass-whiskey"></i> ハイボール・サワー・カクテル</h2>
+                    
+                    <div class="menu-subcategory">
+                        <h3>ハイボール</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">知多</span><span class="item-price">1,200円</span></li>
+                            <li class="menu-item"><span class="item-name">碧 AO / 山崎 / 白州 / 響</span><span class="item-price">各1,000円</span></li>
+                            <li class="menu-item"><span class="item-name">富士山麓</span><span class="item-price">780円</span></li>
+                            <li class="menu-item"><span class="item-name">角ハイボール / メガ角</span><span class="item-price">550円 / 1,000円</span></li>
+                            <li class="menu-item"><span class="item-name">ジンジャーハイ / コークハイ</span><span class="item-price">各550円</span></li>
+                            <li class="menu-item"><span class="item-name">キリン 陸ハイボール</span><span class="item-price">500円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>サワー</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">沖縄シークワーサーサワー（当店オリジナル！）</span><span class="item-price">650円</span></li>
+                            <li class="menu-item"><span class="item-name">氷結無糖レモン / グレープフルーツサワー</span><span class="item-price">各650円</span></li>
+                            <li class="menu-item"><span class="item-name">カルピスサワー / 梅干しサワー</span><span class="item-price">各650円</span></li>
+                            <li class="menu-item"><span class="item-name">ジャスミンハイ / ウーロンハイ / 緑茶ハイ / 紅茶ハイ</span><span class="item-price">各600円</span></li>
+                        </ul>
+                        <p style="font-size: 0.85rem; color: var(--primary-dark); margin-top: 10px;">※サワー・ハイボール濃いめ：＋200円</p>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>カクテル（各600円）</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item">
+                                <div>
+                                    <span class="item-name">ジンベース</span>
+                                    <span class="item-desc">ジンバック、ジンライム、ジントニック</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div>
+                                    <span class="item-name">ウォッカベース</span>
+                                    <span class="item-desc">モスコミュール、スクリュードライバー</span>
+                                </div>
+                            </li>
+                            <li class="menu-item">
+                                <div>
+                                    <span class="item-name">カシス・カンパリ・ピーチ</span>
+                                    <span class="item-desc">ソーダ、オレンジ、グレープフルーツ、ウーロン等</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Shochu -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-wine-bottle"></i> 焼酎（芋・麦・米・泡盛）</h2>
+                    
+                    <div class="menu-subcategory">
+                        <h3>芋焼酎</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">富乃宝山</span><span class="item-price">一杯 700円 / ボトル 4,500円</span></li>
+                            <li class="menu-item"><span class="item-name">赤兎馬 紫</span><span class="item-price">一杯 700円 / ボトル 5,000円</span></li>
+                            <li class="menu-item"><span class="item-name">黒霧島</span><span class="item-price">一杯 600円 / ボトル 2,500円</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>麦・米・泡盛</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">吉四六 / 中々</span><span class="item-price">各700円〜</span></li>
+                            <li class="menu-item"><span class="item-name">米・鳥飼</span><span class="item-price">一杯 700円 / ボトル 5,000円</span></li>
+                            <li class="menu-item"><span class="item-name">泡盛・残波</span><span class="item-price">一杯 650円 / ボトル 2,500円</span></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="menu-subcategory">
+                        <h3>焼酎のお供</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">ミネラルウォーター / ソーダ</span><span class="item-price">220円</span></li>
+                            <li class="menu-item"><span class="item-name">お茶（ウーロン茶・緑茶・麦茶）</span><span class="item-price">450円</span></li>
+                            <li class="menu-item"><span class="item-name">氷 110円 / 梅干し 150円 / レモン 250円</span></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Softdrinks -->
+                <section class="menu-category">
+                    <h2><i class="fa-solid fa-glass-water"></i> 果実酒・ソフトドリンク</h2>
+                    
+                    <div class="menu-subcategory">
+                        <h3>果実酒（各500円）</h3>
+                        <p style="font-size: 0.9rem; margin-bottom: 10px;">ロック・ソーダ割り・水割り等</p>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">杏露酒 / 檸檬酒 / 林檎酒 / 荔枝酒 / 山査子酒</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-subcategory">
+                        <h3>ソフトドリンク（各350円）</h3>
+                        <ul class="menu-list">
+                            <li class="menu-item"><span class="item-name">コーラ / ジンジャーエール</span></li>
+                            <li class="menu-item"><span class="item-name">オレンジ / グレープフルーツ / アップル</span></li>
+                            <li class="menu-item"><span class="item-name">ウーロン茶 / 緑茶 / ジャスミン茶 / カルピス</span></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <div class="back-btn">
+                    <a href="index.html" class="btn btn-outline"><i class="fa-solid fa-arrow-left"></i> トップページに戻る</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="copyright">&copy; 遊や All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
